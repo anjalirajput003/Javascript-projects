@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    width: max-content;
+    position: relative;
+}
+
+h1::after{
+    content: '';
+    height: 5px;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(to right, red, blue);
+}
+
+button::before{
+    content: 'Click';
+    background: linear-gradient(to left, red, blue);
+    height: 50px;
+    width: 10%;
+    position: absolute;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+button::before:hover{
+    background: linear-gradient(to right, red, blue);
+    position: absolute;
+    cursor: pointer;
+    height: 50px;
+    width: 10%;
+    border-radius: 20px;
+}
